@@ -1,6 +1,6 @@
 # Martyn
 
-Based in New York. I build browser games, small web apps, CAD/3D-printing tools, and agent infrastructure.
+Based in NJ/NY, USA. I build things, accelerating with AI.
 
 ### Projects
 
